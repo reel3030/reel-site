@@ -200,3 +200,29 @@ h2 {
     color: rgba(255, 255, 255, 0.6);
     font-size: 0.85rem;
 }
+
+body.is-anniversary-day h1 {
+    font-size: clamp(30px, 8vw, 48px);
+}
+
+body.is-anniversary-day .celebration {
+    margin-top: 24px;
+}
+
+body.is-anniversary-day .celebration h2 {
+    font-size: clamp(20px, 5vw, 28px);
+}
+
+body.is-anniversary-day .countdown {
+    margin-top: 24px;
+}
+
+body.is-anniversary-day .clock {
+    font-size: clamp(1.1rem, 4vw, 1.5rem);
+    color: rgba(255, 255, 255, 0.75);
+}
+
+body.is-anniversary-day .progress,
+body.is-anniversary-day .milestones {
+    opacity: 0.75;
+}

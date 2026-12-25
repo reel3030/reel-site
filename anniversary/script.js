@@ -188,7 +188,13 @@
         elements.minutes.textContent = pad(minutes);
         elements.seconds.textContent = pad(seconds);
 
-        const headline = state.number === 0 ? "サーバー開設まで" : `${state.number}周年まで`;
+        document.body.classList.toggle("is-anniversary-day", state.isAnniversaryDay);
+
+        const headline = state.isAnniversaryDay
+            ? `${state.completed}周年おめでとう🎉`
+            : state.number === 0
+              ? "サーバー開設まで"
+              : `${state.number}周年まで`;
         if (elements.headline.textContent !== headline) {
             elements.headline.textContent = headline;
         }
