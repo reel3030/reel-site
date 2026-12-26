@@ -260,7 +260,7 @@
                 elements.celebrationTitle.textContent = celebrationTitle;
             }
 
-            const celebrationText = `${formatDate(anniversary(state.completed), true)} に${state.completed}周年を迎えました。`;
+            const celebrationText = `$Discord鯖は{formatDate(anniversary(state.completed), true)} に${state.completed}周年を迎えました。`;
             if (elements.celebrationText.textContent !== celebrationText) {
                 elements.celebrationText.textContent = celebrationText;
             }
