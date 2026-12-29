@@ -19,7 +19,6 @@
     <meta name="robots" content="index, follow">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- <meta name="description" content="りーるのポートフォリオサイト。デザインやゲーム制作に関する情報を発信しています。"> -->
     <title>りーるのサイト</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -65,9 +64,40 @@
             href="https://github.com/reel3030/reel-site">このページのGithub</a><br>
         <a href=april-fools />エイプリルフールver(Archive)</a><br>
         <a href=https://stats.uptimerobot.com/k5SBtH8tv5>Status</a><br><a href="profile/">プロフィールページ</a>
-        <br><a href="contact/">contact</a><br><a href="anniversary/">Discord鯖(自鯖)の1周年カウントダウン</a>
+        <br><a href="contact/">contact</a><br><a href="anniversary/" id="anniversary-link">Discord鯖(自鯖)の2周年のカウントダウン</a>
     </div>
 
+    <script src="anniversary/config.js"></script>
+    <script>
+        (() => {
+            "use strict";
+
+            const START = window.ANNIVERSARY_CONFIG.start;
+            const anniversaryTime = (n) =>
+                Date.UTC(START.year + n, START.month - 1, START.day, START.hour - 9, START.minute, START.second);
+            const link = document.getElementById("anniversary-link");
+
+            const updateAnniversaryLink = () => {
+                const now = Date.now();
+                let completed = 0;
+                while (anniversaryTime(completed + 1) <= now) {
+                    completed += 1;
+                }
+                const label = `Discord鯖(自鯖)の${completed + 1}周年のカウントダウン`;
+                if (link.textContent !== label) {
+                    link.textContent = label;
+                }
+            };
+
+            updateAnniversaryLink();
+            window.setInterval(updateAnniversaryLink, 1000);
+            document.addEventListener("visibilitychange", () => {
+                if (!document.hidden) {
+                    updateAnniversaryLink();
+                }
+            });
+        })();
+    </script>
 </body>
 
 </html>

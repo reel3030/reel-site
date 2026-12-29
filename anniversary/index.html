@@ -15,11 +15,11 @@
     <!-- Vercel Web Analytics -->
     <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 
-    <meta name="description" content="Discordサーバーの周年カウントダウンと記念日のページ。1周年までの日数・経過日数・これまでの記念日がわかります。">
+    <meta name="description" content="Discordサーバーの周年カウントダウンと記念日のページ。次の周年までの日数や、これまでの周年からの経過日数がわかります。">
     <meta name="robots" content="index, follow">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Discord鯖1周年カウントダウン - りーるのサイト</title>
+    <title>Discordサーバーの1周年カウントダウン - りーるのサイト</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700&display=swap" rel="stylesheet">
@@ -33,13 +33,13 @@
 
     <main>
         <header>
-            <h1 id="headline">Discord鯖1周年まで</h1>
+            <h1 id="headline">Discordサーバーの1周年まで</h1>
             <p class="meta-line" id="started-at">JST ----</p>
             <p class="meta-line" id="target-at">JST ----</p>
         </header>
 
         <section class="celebration" id="celebration" aria-labelledby="celebration-title" hidden>
-            <h2 id="celebration-title">Discord鯖1周年おめでとう</h2>
+            <h2 id="celebration-title">Discordサーバー1周年おめでとう</h2>
             <p class="celebration-text" id="celebration-text">1年間ありがとうございました。</p>
         </section>
 
@@ -48,7 +48,7 @@
                 <span id="days">--</span><span class="clock-unit">日</span>
                 <span class="clock-time"><span id="hours">--</span>:<span id="minutes">--</span>:<span id="seconds">--</span></span>
             </p>
-            <p class="note" id="countdown-note" aria-live="polite">1周年まで あと -- 日</p>
+            <p class="note" id="countdown-note" aria-live="polite">Discordサーバーの1周年まで あと -- 日</p>
         </section>
 
         <section class="progress" aria-label="周年までの進捗">
@@ -73,6 +73,7 @@
         </noscript>
     </main>
 
+    <script src="config.js"></script>
     <script src="script.js"></script>
 </body>
 
